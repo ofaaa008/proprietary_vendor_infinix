@@ -1119,6 +1119,7 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X6850/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg
 
 PRODUCT_PACKAGES += \
+    gc02m3macro_mipi_raw_IdxMgr \
     libCamera_gc32e1mipiraw_FilmVideo_zoom1 \
     libCamera_pblcgc32e1mipiraw_FilmVideo_zoom1 \
     libCamera_pblcs5khm6sxmipiraw_Facebeauty_Capture_MF_zoom1 \
@@ -1187,6 +1188,8 @@ PRODUCT_PACKAGES += \
     libaiselector \
     libmtk_drvb \
     libpq_prot \
+    pblcgc02m3macro_mipi_raw_IdxMgr \
+    pbrogc02m3macro_mipi_raw_IdxMgr \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.pq@2.0 \
     vendor.mediatek.hardware.videotelephony@1.0 \
