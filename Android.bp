@@ -15218,6 +15218,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmnl.so",
             ],
             shared_libs: [
+                "libcutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -25698,6 +25699,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/mt6789/libsegmention.so",
             ],
             shared_libs: [
+                "libtflite_native_gainference",
                 "libtflite_native_seginference",
                 "libc",
                 "libm",
@@ -28700,6 +28702,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.silead.hardware.fingerprintext@1.0.so",
             ],
             shared_libs: [
+                "libshim_X6850_base",
                 "libhidlbase",
                 "libhidltransport",
                 "libhwbinder",
