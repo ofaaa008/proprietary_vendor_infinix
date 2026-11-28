@@ -1603,6 +1603,7 @@ PRODUCT_PACKAGES += \
     libcam3_tranpriorityctrl \
     libcam3_transerverengine \
     libcam3_tranwatchdogmonitor \
+    libcam_camkit_utils \
     libcam_tranvipscheduler \
     libcamalgo.3dnr \
     libcamalgo.dngop \
@@ -1708,6 +1709,7 @@ PRODUCT_PACKAGES += \
     libtlcWidevineModularDrm \
     libtneclient \
     libtouch_rejection \
+    libtran_sensorhub_oismgr \
     libtrancamJsonConvertor \
     libtrancam_filelockmgr \
     libtranlog \
