@@ -2144,27 +2144,3 @@ PRODUCT_PACKAGES += \
     wlan_assistant \
     wmt_launcher \
     wmt_loader
-
-# Radio/firmware images (radio/), registered as radio update payloads.
-INSTALLED_RADIOIMAGE_TARGETS += \
-    $(PRODUCT_OUT)/radio/dpm.img \
-    $(PRODUCT_OUT)/radio/gz.img \
-    $(PRODUCT_OUT)/radio/lk.img \
-    $(PRODUCT_OUT)/radio/logo.img \
-    $(PRODUCT_OUT)/radio/mcupm.img \
-    $(PRODUCT_OUT)/radio/md1img.img \
-    $(PRODUCT_OUT)/radio/pi_img.img \
-    $(PRODUCT_OUT)/radio/scp.img \
-    $(PRODUCT_OUT)/radio/spmfw.img \
-    $(PRODUCT_OUT)/radio/sspm.img
-
-$(call add-radio-file-sha1-checked,radio/dpm.img)
-$(call add-radio-file-sha1-checked,radio/gz.img)
-$(call add-radio-file-sha1-checked,radio/lk.img)
-$(call add-radio-file-sha1-checked,radio/logo.img)
-$(call add-radio-file-sha1-checked,radio/mcupm.img)
-$(call add-radio-file-sha1-checked,radio/md1img.img)
-$(call add-radio-file-sha1-checked,radio/pi_img.img)
-$(call add-radio-file-sha1-checked,radio/scp.img)
-$(call add-radio-file-sha1-checked,radio/spmfw.img)
-$(call add-radio-file-sha1-checked,radio/sspm.img)
