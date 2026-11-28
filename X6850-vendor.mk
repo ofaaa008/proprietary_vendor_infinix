@@ -1119,6 +1119,49 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X6850/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg
 
 PRODUCT_PACKAGES += \
+    libCamera_gc32e1mipiraw_FilmVideo_zoom1 \
+    libCamera_pblcgc32e1mipiraw_FilmVideo_zoom1 \
+    libCamera_pblcs5khm6sxmipiraw_Facebeauty_Capture_MF_zoom1 \
+    libCamera_pblcs5khm6sxmipiraw_Facebeauty_Capture_MF_zoom2 \
+    libCamera_pblcs5khm6sxmipiraw_Facebeauty_Capture_zoom1 \
+    libCamera_pblcs5khm6sxmipiraw_Facebeauty_Capture_zoom2 \
+    libCamera_pblcs5khm6sxmipiraw_Facebeauty_preview_zoom1 \
+    libCamera_pblcs5khm6sxmipiraw_Facebeauty_preview_zoom2 \
+    libCamera_pblcs5khm6sxmipiraw_ISZ_preview \
+    libCamera_pblcs5khm6sxmipiraw_MFNR_ISZ_zoom \
+    libCamera_pblcs5khm6sxmipiraw_Pro_ISZ_Capture \
+    libCamera_pblcs5khm6sxmipiraw_Raw_HDR_ISZ \
+    libCamera_pblcs5khm6sxmipiraw_Resolution_ISZ_zoom \
+    libCamera_pblcs5khm6sxmipiraw_Speedy_Night_zoom1 \
+    libCamera_pblcs5khm6sxmipiraw_Speedy_Night_zoom2 \
+    libCamera_pblcs5khm6sxmipiraw_Supernight_Preview \
+    libCamera_pbrogc32e1mipiraw_FilmVideo_zoom1 \
+    libCamera_pbros5khm6sxmipiraw_Facebeauty_Capture_MF_zoom1 \
+    libCamera_pbros5khm6sxmipiraw_Facebeauty_Capture_MF_zoom2 \
+    libCamera_pbros5khm6sxmipiraw_Facebeauty_Capture_zoom1 \
+    libCamera_pbros5khm6sxmipiraw_Facebeauty_Capture_zoom2 \
+    libCamera_pbros5khm6sxmipiraw_Facebeauty_preview_zoom1 \
+    libCamera_pbros5khm6sxmipiraw_Facebeauty_preview_zoom2 \
+    libCamera_pbros5khm6sxmipiraw_ISZ_preview \
+    libCamera_pbros5khm6sxmipiraw_MFNR_ISZ_zoom \
+    libCamera_pbros5khm6sxmipiraw_Pro_ISZ_Capture \
+    libCamera_pbros5khm6sxmipiraw_Raw_HDR_ISZ \
+    libCamera_pbros5khm6sxmipiraw_Resolution_ISZ_zoom \
+    libCamera_pbros5khm6sxmipiraw_Supernight_Preview \
+    libCamera_s5khm6sxmipiraw_Facebeauty_Capture_MF_zoom1 \
+    libCamera_s5khm6sxmipiraw_Facebeauty_Capture_MF_zoom2 \
+    libCamera_s5khm6sxmipiraw_Facebeauty_Capture_zoom1 \
+    libCamera_s5khm6sxmipiraw_Facebeauty_Capture_zoom2 \
+    libCamera_s5khm6sxmipiraw_Facebeauty_preview_zoom1 \
+    libCamera_s5khm6sxmipiraw_Facebeauty_preview_zoom2 \
+    libCamera_s5khm6sxmipiraw_ISZ_preview \
+    libCamera_s5khm6sxmipiraw_MFNR_ISZ_zoom \
+    libCamera_s5khm6sxmipiraw_Pro_ISZ_Capture \
+    libCamera_s5khm6sxmipiraw_Raw_HDR_ISZ \
+    libCamera_s5khm6sxmipiraw_Resolution_ISZ_zoom \
+    libCamera_s5khm6sxmipiraw_Speedy_Night_zoom1 \
+    libCamera_s5khm6sxmipiraw_Speedy_Night_zoom2 \
+    libCamera_s5khm6sxmipiraw_Supernight_Preview \
     libadpcmdec_mtk \
     libaedv \
     libcapctrl \
@@ -2096,28 +2139,3 @@ PRODUCT_PACKAGES += \
     wlan_assistant \
     wmt_launcher \
     wmt_loader
-
-# Radio/firmware images (radio/), installed via INSTALLED_RADIOIMAGE_TARGETS
-# so the packager picks them up as radio update payloads.
-INSTALLED_RADIOIMAGE_TARGETS += \
-    $(PRODUCT_OUT)/radio/dpm.img \
-    $(PRODUCT_OUT)/radio/gz.img \
-    $(PRODUCT_OUT)/radio/lk.img \
-    $(PRODUCT_OUT)/radio/logo.img \
-    $(PRODUCT_OUT)/radio/mcupm.img \
-    $(PRODUCT_OUT)/radio/md1img.img \
-    $(PRODUCT_OUT)/radio/pi_img.img \
-    $(PRODUCT_OUT)/radio/scp.img \
-    $(PRODUCT_OUT)/radio/spmfw.img \
-    $(PRODUCT_OUT)/radio/sspm.img
-
-$(call add-radio-file-sha1-checked,radio/dpm.img)
-$(call add-radio-file-sha1-checked,radio/gz.img)
-$(call add-radio-file-sha1-checked,radio/lk.img)
-$(call add-radio-file-sha1-checked,radio/logo.img)
-$(call add-radio-file-sha1-checked,radio/mcupm.img)
-$(call add-radio-file-sha1-checked,radio/md1img.img)
-$(call add-radio-file-sha1-checked,radio/pi_img.img)
-$(call add-radio-file-sha1-checked,radio/scp.img)
-$(call add-radio-file-sha1-checked,radio/spmfw.img)
-$(call add-radio-file-sha1-checked,radio/sspm.img)
